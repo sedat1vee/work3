@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="shortcut icon" href="image/favicon.png" type="image/png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    />
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="wrapper">
+        <div class="header__wrapper">
+          <div class="wrapper__logo">
+            <a href="/" class="wrapper__logo-link">
+              <img
+                src="image/logo.png"
+                alt="logo"
+                class="wrapper__logo-pic"
+                width="150"
+                height="auto"
+              />
+            </a>
+          </div>
+          <nav class="header__nav">
+            <ul class="header__list-menu">
+              <li class="header__item">
+                <a href="index.html" class="header__link">Головна</a>
+              </li>
+              <li class="header__item">
+                <a href="news.html" class="header__link">Новини</a>
+              </li>
+              <li class="header__item">
+                <a href="education.html" class="header__link">Навчання</a>
+              </li>
+              <li class="header__item">
+                <a href="contacts.html" class="header__link">Контакти</a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </header>
+    <main class="main">
+      <h3>Контакти</h3>
+      <p>
+        Електронна пошта: <a href="#">kit.mf@znu.edu.ua</a><br />
+        Адреса: 69600, м. Запоріжжя, вул. Університетська, 66 (I корп., ауд. 39)
+      </p>
+
+      <hr />
+      <!-- Форма зворотного зв’язку -->
+      <section class="feedback">
+        <h2 class="feedback__title">Зворотний зв’язок</h2>
+        <form action="#" method="post" class="feedback__form">
+          <label for="name" class="feedback__label">Ім'я:</label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            class="feedback__input"
+            placeholder="Ваше ім'я"
+            required
+          />
+
+          <label for="email" class="feedback__label">Електронна пошта:</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            class="feedback__input"
+            placeholder="example@mail.com"
+            required
+          />
+
+          <label for="subject" class="feedback__label">Тема:</label>
+          <input
+            type="text"
+            id="subject"
+            name="subject"
+            class="feedback__input"
+            placeholder="Тема повідомлення"
+          />
+
+          <label for="message" class="feedback__label">Повідомлення:</label>
+          <textarea
+            id="message"
+            name="message"
+            class="feedback__textarea"
+            rows="5"
+            placeholder="Ваше повідомлення..."
+            required
+          ></textarea>
+
+          <button type="submit" class="feedback__button">Відправити</button>
+        </form>
+      </section>
+    </main>
+
+    <footer></footer>
+  </body>
+</html>
